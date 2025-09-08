@@ -1,0 +1,14 @@
+/Users/admin/template /backend/src/main/java/com/example/backend/BackendApplication.java
+/Users/admin/template /backend/src/main/java/com/example/backend/auth/AuthController.java
+/Users/admin/template /backend/src/main/java/com/example/backend/card/Card.java
+/Users/admin/template /backend/src/main/java/com/example/backend/card/CardController.java
+/Users/admin/template /backend/src/main/java/com/example/backend/card/CardRepository.java
+/Users/admin/template /backend/src/main/java/com/example/backend/config/DataSeeder.java
+/Users/admin/template /backend/src/main/java/com/example/backend/config/StaticResourcesConfig.java
+/Users/admin/template /backend/src/main/java/com/example/backend/config/WebConfig.java
+/Users/admin/template /backend/src/main/java/com/example/backend/post/Post.java
+/Users/admin/template /backend/src/main/java/com/example/backend/post/PostController.java
+/Users/admin/template /backend/src/main/java/com/example/backend/post/PostRepository.java
+/Users/admin/template /backend/src/main/java/com/example/backend/upload/UploadController.java
+/Users/admin/template /backend/src/main/java/com/example/backend/user/User.java
+/Users/admin/template /backend/src/main/java/com/example/backend/user/UserRepository.java
